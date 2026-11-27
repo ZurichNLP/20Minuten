@@ -10,4 +10,4 @@ If you're looking for the dataset presented in [kew et al., 2023](), which is us
 
 In each subdirectory, you'll find the appropriate README containing information on accessing the dataset and running experiments.
 
-Please note that the 20Minuten dataset is cleared for non-commercial research only. 
+The 20Minuten dataset is cleared for non-commercial research only. 
